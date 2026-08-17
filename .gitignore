@@ -1,0 +1,16 @@
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+logs/
+*.log
+HadoopDoctor-v1.0.0-Windows-x64.zip
+installer/
+*.zip
