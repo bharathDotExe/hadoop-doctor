@@ -1,0 +1,70 @@
+2026-08-14 20:39:48,224 [INFO] core.resume_manager: Resumed from state: START_CLUSTER (last updated: 2026-08-14T20:26:19.809869)
+2026-08-14 20:39:52,448 [INFO] core.resume_manager: Resumed from state: START_CLUSTER (last updated: 2026-08-14T20:26:19.809869)
+2026-08-14 20:39:52,449 [INFO] core.orchestrator: Starting from state: START_CLUSTER
+2026-08-14 20:39:52,450 [INFO] core.orchestrator: Resuming from: START_CLUSTER
+2026-08-14 20:39:52,451 [INFO] core.orchestrator: === STARTING HADOOP CLUSTER ===
+2026-08-14 20:39:52,452 [INFO] core.orchestrator:   Pulling Docker images...
+2026-08-14 20:39:52,453 [INFO] core.orchestrator: Pulling Docker images (this may take a while)...
+2026-08-14 20:39:56,258 [INFO] core.orchestrator:   ⟳ Retry 1/3 after 2s...
+2026-08-14 20:40:01,088 [INFO] core.orchestrator:   ⟳ Retry 2/3 after 4s...
+2026-08-14 20:40:07,460 [INFO] core.orchestrator:   ⟳ Retry 3/3 after 8s...
+2026-08-14 20:40:17,767 [INFO] core.orchestrator:   ⚠ Image pull failed (will try with compose up): time="2026-08-14T20:40:17+05:30" level=warning msg="C:\\hadoop-docker\\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ historyserver Pulling 
+ namenode Pulling 
+ nodemanager Pulling 
+ datanode Pulling 
+ resourcemanager Pulling 
+ nodemanager Error failed to resolve reference "docker.io/bde2020/hadoop-nodemanager:2.0.0-hadoop3.2.1-java8": failed to do request: Head "https://registry-1.docker.io/v2/bde2020/hadoop-nodemanager/manifests/2.0.0-hadoop3.2.1-java8": dialing registry-1.docker.io:443 container via direct connection because static system has no HTTPS proxy: connecting to registry-1.docker.io:443: dial tcp: lookup registry-1.docker.io: no such host
+ datanode  Interrupted
+ historyserver  Interrupted
+ namenode  Interrupted
+ resourcemanager  Interrupted
+Error response from daemon: failed to resolve reference "docker.io/bde2020/hadoop-nodemanager:2.0.0-hadoop3.2.1-java8": failed to do request: Head "https://registry-1.docker.io/v2/bde2020/hadoop-nodemanager/manifests/2.0.0-hadoop3.2.1-java8": dialing registry-1.docker.io:443 container via direct connection because static system has no HTTPS proxy: connecting to registry-1.docker.io:443: dial tcp: lookup registry-1.docker.io: no such host
+
+2026-08-14 20:40:17,768 [INFO] core.orchestrator:   AI: Unknown error
+2026-08-14 20:40:17,769 [INFO] core.orchestrator:   Running: docker compose up -d
+2026-08-14 20:40:17,769 [INFO] core.orchestrator: Running: docker compose up -d (in C:\hadoop-docker)
+2026-08-14 20:40:24,259 [INFO] core.orchestrator:   ✓ docker compose up -d completed
+2026-08-14 20:40:24,259 [INFO] core.resume_manager: State: START_CLUSTER → VERIFY_CONTAINERS
+2026-08-14 20:40:24,262 [INFO] core.orchestrator: === VERIFYING CONTAINERS ===
+2026-08-14 20:40:24,263 [INFO] core.orchestrator:   Waiting 20s for containers to initialize...
+2026-08-14 20:40:44,621 [INFO] core.orchestrator:   │ historyserver	Up 20 seconds (health: starting)	0.0.0.0:8188->8188/tcp, [::]:8188->8188/tcp
+2026-08-14 20:40:44,622 [INFO] core.orchestrator:   │ nodemanager	Up 20 seconds (health: starting)	0.0.0.0:8042->8042/tcp, [::]:8042->8042/tcp
+2026-08-14 20:40:44,624 [INFO] core.orchestrator:   │ resourcemanager	Up 21 seconds (health: starting)	0.0.0.0:8088->8088/tcp, [::]:8088->8088/tcp
+2026-08-14 20:40:44,624 [INFO] core.orchestrator:   │ datanode	Up 21 seconds (health: starting)	0.0.0.0:9864->9864/tcp, [::]:9864->9864/tcp
+2026-08-14 20:40:44,625 [INFO] core.orchestrator:   │ namenode	Up 22 seconds (healthy)	0.0.0.0:9000->9000/tcp, [::]:9000->9000/tcp, 0.0.0.0:9870->9870/tcp, [::]:9870->9870/tcp
+2026-08-14 20:40:44,627 [INFO] core.orchestrator:   │ charming_taussig	Exited (137) 2 months ago
+2026-08-14 20:40:44,628 [INFO] core.orchestrator:   │ happy_hypatia	Exited (0) 2 months ago
+2026-08-14 20:40:44,630 [INFO] core.orchestrator:   │ vibrant_hodgkin	Exited (0) 2 months ago
+2026-08-14 20:40:44,648 [INFO] core.orchestrator:   ✓ namenode: running
+2026-08-14 20:40:44,660 [INFO] core.orchestrator:   ✓ datanode: running
+2026-08-14 20:40:44,673 [INFO] core.orchestrator:   ✓ resourcemanager: running
+2026-08-14 20:40:44,676 [INFO] core.orchestrator:   ✓ nodemanager: running
+2026-08-14 20:40:44,679 [INFO] core.orchestrator:   ✓ All containers running
+2026-08-14 20:40:44,682 [INFO] core.resume_manager: State: VERIFY_CONTAINERS → VERIFY_HDFS
+2026-08-14 20:40:44,729 [INFO] core.orchestrator: === VERIFYING HDFS (NameNode UI) ===
+2026-08-14 20:40:44,753 [INFO] core.orchestrator:   Waiting for NameNode UI at http://localhost:9870 ...
+2026-08-14 20:40:44,776 [INFO] core.health_checker: Waiting for namenode_ui at http://localhost:9870 (max 300s)...
+2026-08-14 20:40:44,870 [INFO] core.health_checker:   ✓ namenode_ui is ready (attempt 1)
+2026-08-14 20:40:44,871 [INFO] core.orchestrator:   ✓ NameNode UI is accessible (82ms)
+2026-08-14 20:40:44,872 [INFO] core.resume_manager: State: VERIFY_HDFS → VERIFY_YARN
+2026-08-14 20:40:44,884 [INFO] core.orchestrator: === VERIFYING YARN (ResourceManager UI) ===
+2026-08-14 20:40:44,903 [INFO] core.orchestrator:   Waiting for YARN UI at http://localhost:8088 ...
+2026-08-14 20:40:44,933 [INFO] core.health_checker: Waiting for yarn_ui at http://localhost:8088 (max 300s)...
+2026-08-14 20:40:45,285 [INFO] core.health_checker:   ✓ yarn_ui is ready (attempt 1)
+2026-08-14 20:40:45,286 [INFO] core.orchestrator:   ✓ YARN ResourceManager UI is accessible (304ms)
+2026-08-14 20:40:45,398 [INFO] core.orchestrator:   ✓ YARN cluster state: STARTED
+2026-08-14 20:40:45,400 [INFO] core.resume_manager: State: VERIFY_YARN → COMPLETE
+2026-08-14 20:40:45,403 [INFO] core.orchestrator: === ✓ INSTALLATION COMPLETE ===
+2026-08-14 20:40:47,621 [INFO] core.orchestrator:   Total time: 0m 52s
+2026-08-14 20:40:47,622 [INFO] core.orchestrator:   URLs:
+2026-08-14 20:40:47,624 [INFO] core.orchestrator:     NameNode UI  → http://localhost:9870
+2026-08-14 20:40:47,625 [INFO] core.orchestrator:     YARN UI      → http://localhost:8088
+2026-08-14 20:40:47,626 [INFO] core.orchestrator:     History UI   → http://localhost:8188
+2026-08-14 20:40:47,627 [INFO] core.orchestrator:     DataNode UI  → http://localhost:9864
+2026-08-14 20:40:47,628 [INFO] core.orchestrator: 
+2026-08-14 20:40:47,630 [INFO] core.orchestrator:   Hadoop cluster is fully operational! 🎉
+2026-08-14 20:40:47,631 [INFO] core.resume_manager: State: COMPLETE → COMPLETE
+2026-08-14 20:42:34,560 [INFO] core.resume_manager: Resumed from state: COMPLETE (last updated: 2026-08-14T20:40:47.633057)
+2026-08-14 20:42:34,561 [INFO] core.orchestrator: Starting from state: COMPLETE
+2026-08-14 20:42:34,562 [INFO] core.orchestrator: Installation already complete!

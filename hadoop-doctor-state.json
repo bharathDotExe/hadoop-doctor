@@ -1,0 +1,147 @@
+{
+  "current_state": "COMPLETE",
+  "previous_state": null,
+  "started_at": "2026-08-14T21:05:17.048467",
+  "last_updated": "2026-08-14T21:06:06.635019",
+  "completed_steps": [
+    "PRECHECK",
+    "ENABLE_HYPERV",
+    "CHECK_DOCKER",
+    "START_DOCKER",
+    "CREATE_DIRECTORY",
+    "GENERATE_COMPOSE",
+    "VALIDATE_COMPOSE",
+    "START_CLUSTER",
+    "VERIFY_CONTAINERS",
+    "VERIFY_HDFS",
+    "VERIFY_YARN",
+    "COMPLETE"
+  ],
+  "failed_steps": [],
+  "repairs_applied": [],
+  "reboot_pending": false,
+  "reboot_reason": null,
+  "metadata": {
+    "precheck": {
+      "windows": {
+        "info": {
+          "platform": "Windows",
+          "release": "11",
+          "version": "10.0.26200",
+          "machine": "AMD64",
+          "caption": "Microsoft Windows 11 Home Single Language",
+          "build_number": "26200",
+          "os_version": "10.0.26200"
+        },
+        "compatible": true
+      },
+      "admin": false,
+      "ram_gb": 15.7,
+      "disk_gb": 106.5,
+      "virtualization": false,
+      "hyperv": false,
+      "internet": true,
+      "ports": {
+        "9870": null,
+        "9864": null,
+        "8088": null,
+        "8042": null,
+        "8020": null
+      },
+      "wsl": {
+        "installed": true,
+        "default_version": 2,
+        "is_wsl2": true,
+        "distributions": [
+          {
+            "name": "\u0000",
+            "state": "\u0000",
+            "version": "\u0000k\u0000a\u0000l\u0000i\u0000-\u0000l\u0000i\u0000n\u0000u\u0000x\u0000",
+            "is_default": false
+          },
+          {
+            "name": "\u0000",
+            "state": "\u0000",
+            "version": "\u0000U\u0000b\u0000u\u0000n\u0000t\u0000u\u0000",
+            "is_default": false
+          },
+          {
+            "name": "\u0000",
+            "state": "\u0000",
+            "version": "\u0000d\u0000o\u0000c\u0000k\u0000e\u0000r\u0000-\u0000d\u0000e\u0000s\u0000k\u0000t\u0000o\u0000p\u0000",
+            "is_default": false
+          }
+        ],
+        "has_distributions": true
+      },
+      "docker_installed": true
+    },
+    "docker_version": "28.5.2",
+    "completed_at": "2026-08-14T21:06:04.542665",
+    "total_duration": "0m 47s",
+    "cluster_status": {
+      "overall_healthy": false,
+      "endpoints": {
+        "namenode_ui": {
+          "ok": true,
+          "status_code": 200,
+          "response_ms": 19.593238830566406,
+          "error": ""
+        },
+        "datanode_ui": {
+          "ok": true,
+          "status_code": 200,
+          "response_ms": 169.65842247009277,
+          "error": ""
+        },
+        "yarn_ui": {
+          "ok": true,
+          "status_code": 200,
+          "response_ms": 22.162437438964844,
+          "error": ""
+        },
+        "history_ui": {
+          "ok": false,
+          "status_code": 0,
+          "response_ms": 8.0718994140625,
+          "error": "Connection refused: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        }
+      },
+      "hdfs_api": {
+        "ok": true,
+        "data": {
+          "FileStatuses": {
+            "FileStatus": [
+              {
+                "accessTime": 0,
+                "blockSize": 0,
+                "childrenNum": 1,
+                "fileId": 16386,
+                "group": "supergroup",
+                "length": 0,
+                "modificationTime": 1786720244189,
+                "owner": "root",
+                "pathSuffix": "tmp",
+                "permission": "755",
+                "replication": 0,
+                "storagePolicy": 0,
+                "type": "DIRECTORY"
+              }
+            ]
+          }
+        }
+      },
+      "yarn_api": {
+        "ok": false,
+        "data": {}
+      },
+      "urls": {
+        "namenode": "http://localhost:9870",
+        "yarn": "http://localhost:8088",
+        "history": "http://localhost:8188",
+        "datanode": "http://localhost:9864"
+      }
+    }
+  },
+  "errors": []
+}

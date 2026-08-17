@@ -1,0 +1,60 @@
+2026-08-14 20:16:30,740 [INFO] core.resume_manager: No existing state file found — starting fresh.
+2026-08-14 20:17:25,392 [INFO] core.resume_manager: No existing state file found — starting fresh.
+2026-08-14 20:17:25,393 [INFO] core.orchestrator: Starting from state: NOT_STARTED
+2026-08-14 20:17:25,393 [INFO] core.resume_manager: State: NOT_STARTED → PRECHECK
+2026-08-14 20:17:25,397 [INFO] core.orchestrator: === SYSTEM PRECHECK ===
+2026-08-14 20:17:25,398 [INFO] core.orchestrator: Checking Windows compatibility...
+2026-08-14 20:17:28,256 [INFO] core.orchestrator:   │ {
+2026-08-14 20:17:28,257 [INFO] core.orchestrator:   │     "Major":  10,
+2026-08-14 20:17:28,258 [INFO] core.orchestrator:   │     "Minor":  0,
+2026-08-14 20:17:28,258 [INFO] core.orchestrator:   │     "Build":  26200,
+2026-08-14 20:17:28,259 [INFO] core.orchestrator:   │     "Revision":  0,
+2026-08-14 20:17:28,260 [INFO] core.orchestrator:   │     "MajorRevision":  0,
+2026-08-14 20:17:28,261 [INFO] core.orchestrator:   │     "MinorRevision":  0
+2026-08-14 20:17:28,261 [INFO] core.orchestrator:   │ }
+2026-08-14 20:17:31,446 [INFO] core.orchestrator:   │ {
+2026-08-14 20:17:31,447 [INFO] core.orchestrator:   │     "Caption":  "Microsoft Windows 11 Home Single Language",
+2026-08-14 20:17:31,447 [INFO] core.orchestrator:   │     "BuildNumber":  "26200",
+2026-08-14 20:17:31,448 [INFO] core.orchestrator:   │     "Version":  "10.0.26200"
+2026-08-14 20:17:31,449 [INFO] core.orchestrator:   │ }
+2026-08-14 20:17:31,509 [INFO] core.orchestrator:   ✓ Windows: Microsoft Windows 11 Home Single Language (Build 26200)
+2026-08-14 20:17:31,510 [INFO] core.orchestrator:   ⚠ Not running as administrator — some steps may fail.
+2026-08-14 20:17:33,511 [INFO] core.orchestrator:   │ 15.7
+2026-08-14 20:17:33,593 [INFO] core.orchestrator:   ✓ RAM: 15.7GB
+2026-08-14 20:17:36,257 [INFO] core.orchestrator:   │ 106
+2026-08-14 20:17:36,315 [INFO] core.orchestrator:   ✓ Free disk: 106.0GB
+2026-08-14 20:17:40,881 [INFO] core.orchestrator:   │ False
+2026-08-14 20:17:40,970 [INFO] core.orchestrator:   ⚠ CPU Virtualization: Disabled (enable in BIOS)
+2026-08-14 20:17:43,944 [INFO] core.orchestrator:   ⚠ Hyper-V: Not enabled
+2026-08-14 20:17:50,052 [INFO] core.orchestrator:   │ False
+2026-08-14 20:17:50,159 [INFO] core.orchestrator: ✗ FAILED at PRECHECK: No internet connectivity. Cannot download Docker/images.
+2026-08-14 20:18:16,142 [INFO] core.resume_manager: Resumed from state: FAILED (last updated: 2026-08-14T20:17:50.159948)
+2026-08-14 20:18:16,143 [INFO] core.orchestrator: Starting from state: FAILED
+2026-08-14 20:18:16,143 [INFO] core.orchestrator: Previous run failed. Resetting and retrying...
+2026-08-14 20:18:16,145 [INFO] core.resume_manager: State: FAILED → PRECHECK
+2026-08-14 20:18:16,148 [INFO] core.orchestrator: === SYSTEM PRECHECK ===
+2026-08-14 20:18:16,172 [INFO] core.orchestrator: Checking Windows compatibility...
+2026-08-14 20:18:17,958 [INFO] core.orchestrator:   │ {
+2026-08-14 20:18:17,958 [INFO] core.orchestrator:   │     "Major":  10,
+2026-08-14 20:18:17,959 [INFO] core.orchestrator:   │     "Minor":  0,
+2026-08-14 20:18:17,960 [INFO] core.orchestrator:   │     "Build":  26200,
+2026-08-14 20:18:17,961 [INFO] core.orchestrator:   │     "Revision":  0,
+2026-08-14 20:18:17,962 [INFO] core.orchestrator:   │     "MajorRevision":  0,
+2026-08-14 20:18:17,963 [INFO] core.orchestrator:   │     "MinorRevision":  0
+2026-08-14 20:18:17,964 [INFO] core.orchestrator:   │ }
+2026-08-14 20:18:20,439 [INFO] core.orchestrator:   │ {
+2026-08-14 20:18:20,439 [INFO] core.orchestrator:   │     "Caption":  "Microsoft Windows 11 Home Single Language",
+2026-08-14 20:18:20,441 [INFO] core.orchestrator:   │     "BuildNumber":  "26200",
+2026-08-14 20:18:20,442 [INFO] core.orchestrator:   │     "Version":  "10.0.26200"
+2026-08-14 20:18:20,443 [INFO] core.orchestrator:   │ }
+2026-08-14 20:18:20,483 [INFO] core.orchestrator:   ✓ Windows: Microsoft Windows 11 Home Single Language (Build 26200)
+2026-08-14 20:18:20,483 [INFO] core.orchestrator:   ⚠ Not running as administrator — some steps may fail.
+2026-08-14 20:18:22,412 [INFO] core.orchestrator:   │ 15.7
+2026-08-14 20:18:22,505 [INFO] core.orchestrator:   ✓ RAM: 15.7GB
+2026-08-14 20:18:24,858 [INFO] core.orchestrator:   │ 106
+2026-08-14 20:18:24,890 [INFO] core.orchestrator:   ✓ Free disk: 106.0GB
+2026-08-14 20:18:28,302 [INFO] core.orchestrator:   │ False
+2026-08-14 20:18:28,407 [INFO] core.orchestrator:   ⚠ CPU Virtualization: Disabled (enable in BIOS)
+2026-08-14 20:18:31,071 [INFO] core.orchestrator:   ⚠ Hyper-V: Not enabled
+2026-08-14 20:18:34,501 [INFO] core.orchestrator:   │ False
+2026-08-14 20:18:34,595 [INFO] core.orchestrator: ✗ FAILED at PRECHECK: No internet connectivity. Cannot download Docker/images.
